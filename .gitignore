@@ -1,0 +1,50 @@
+# ======================
+# ENV / SECRETS
+# ======================
+.env
+.env.*
+.user.ini
+
+# ======================
+# LOGS / RUNTIME
+# ======================
+log/
+log.txt
+admin_logs.php
+*.log
+
+# ======================
+# UPLOADS / GENERATED
+# ======================
+uploads/
+upload_avatar.php
+
+# ======================
+# DEPENDENCIES
+# ======================
+vendor/
+node_modules/
+composer.phar
+
+# ======================
+# DATABASE / EXPORTS
+# ======================
+database.sql
+export_excel.php
+show_database.php
+
+# ======================
+# SYSTEM
+# ======================
+.DS_Store
+Thumbs.db
+# Temporary files
+structure.txt
+
+# Config with secrets
+config/db.php
+
+# Bot runtime states and logs
+bot_states/log/
+bot_states/user_states/
+admin/volunteer/state/
