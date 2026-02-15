@@ -1,0 +1,93 @@
+:root {
+	--ui-font-family-open-sans: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src:
+		local('Open Sans'),
+		url('../fonts/51erbgXO1Df5.woff') format('woff'),
+		url('../fonts/ogCnXocIxbjj.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src:
+		local('Open Sans Light'),
+		url('../fonts/xRZ83orBMYxP.woff') format('woff'),
+		url('../fonts/T6QbNJeivLWp.ttf') format('truetype');
+	font-weight: 300;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src:
+		local('Open Sans Semibold'),
+		url('../fonts/ecMhufoxpIvU.woff') format('woff'),
+		url('../fonts/vb6AwDUUMDIe.ttf') format('truetype');
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Open Sans';
+	src:
+		local('Open Sans Bold'),
+		url('../fonts/GXyUoziHMxaO.woff') format('woff'),
+		url('../fonts/PPa7DawDz8LX.ttf') format('truetype');
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OpenSans';
+	src:
+		local('Open Sans'),
+		url('../fonts/51erbgXO1Df5.woff') format('woff'),
+		url('../fonts/ogCnXocIxbjj.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OpenSans-Regular';
+	src:
+		local('Open Sans'),
+		url('../fonts/51erbgXO1Df5.woff') format('woff'),
+		url('../fonts/ogCnXocIxbjj.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OpenSans-Light';
+	src:
+		local('Open Sans Light'),
+		url('../fonts/xRZ83orBMYxP.woff') format('woff'),
+		url('../fonts/T6QbNJeivLWp.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OpenSans-Semibold';
+	src:
+		local('Open Sans Semibold'),
+		url('../fonts/ecMhufoxpIvU.woff') format('woff'),
+		url('../fonts/vb6AwDUUMDIe.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OpenSans-Bold';
+	src:
+		local('Open Sans Bold'),
+		url('../fonts/GXyUoziHMxaO.woff') format('woff'),
+		url('../fonts/PPa7DawDz8LX.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}

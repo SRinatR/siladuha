@@ -1,0 +1,6 @@
+# Включение сессий
+php_flag session.auto_start On
+php_value session.use_cookies 1
+php_value session.use_only_cookies 1
+php_value session.cookie_path /
+php_value session.gc_maxlifetime 3600
