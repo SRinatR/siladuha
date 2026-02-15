@@ -48,3 +48,15 @@ config/db.php
 bot_states/log/
 bot_states/user_states/
 admin/volunteer/state/
+# Config files with secrets
+admin/db.php
+admin/volunteer/db.php
+
+# Debug/log files
+bot_states/debug.txt
+
+# Archives
+*.zip
+
+# Metadata (if not needed)
+photo-contest/assets/media/participants/metadata.json
